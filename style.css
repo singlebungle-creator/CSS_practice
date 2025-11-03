@@ -1,0 +1,42 @@
+a {
+	color:black;
+	text-decoration: none;
+}
+#title {
+	font-size:30px;
+	text-align:center;
+	border-bottom:1px solid gray;
+	padding:20px;
+	margin:0px;
+	display:grid;
+	grid-template-columns: 10fr 1fr;
+}
+h1 {
+	margin:0px;
+}
+#content {
+	display: grid;
+	grid-template-columns: 150px 1fr;
+}
+#content ol {
+	border-right:1px solid gray;
+	margin:0px;
+	padding: 15px;
+}
+h2 {
+	margin-bottom: 10px;
+}
+#article {
+	margin-left: 10px;
+}
+@media(max-width:700px) {
+	#title {
+		display:block;
+	}
+	#content {
+		display: block;
+	}
+	#content ol {
+		border-right:none;
+	}
+}
